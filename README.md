@@ -67,19 +67,6 @@ Residência em TIC 20 (Capacita Brasil), em projeto real para empresa parceira:
 
 ---
 
-## 🚀 Projetos em destaque
-
-| Projeto | Descrição | Stack |
-|---|---|---|
-| [**trilha-de-estudos-api**](https://github.com/gmatosc/trilha-de-estudos-api) | API REST para registrar cursos e certificados e visualizá-los numa linha do tempo de estudos, com filtros por área, instituição e ano | JavaScript · API REST |
-| [**clone-tabnews-ia**](https://github.com/gmatosc/clone-tabnews-ia) | Recriação do TabNews construída com **agentes de IA** | IA · Agentes |
-| [**TabnewsCLO**](https://github.com/gmatosc/TabnewsCLO) | Clone do TabNews | JavaScript |
-| [**Digital_Store**](https://github.com/gmatosc/Digital_Store) | Loja virtual publicada na Vercel | JavaScript · Vercel |
-| [**KiloWatch**](https://github.com/gmatosc/KiloWatch) | *(adicione uma descrição curta)* | JavaScript |
-| [**Show-dos-Flashcards**](https://github.com/gmatosc/Show-dos-Flashcards) | *(adicione uma descrição curta)* | — |
-
----
-
 ## 🎓 Formação e certificações
 
 - 🎓 **Bacharelado em Administração** — Universidade Estadual do Ceará (2022 – 2026)
